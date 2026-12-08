@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "name": {
+      "value": "Sam",
+      "updated": "2026-12-08"
+    }
+  },
+  "preferences": {
+    "language_preference": {
+      "value": "English",
+      "updated": "2026-12-08"
+    }
+  },
+  "projects": {},
+  "relationships": {
+    "family": {
+      "value": "Mommy",
+      "updated": "2026-12-08"
+    }
+  },
+  "wishes": {},
+  "notes": {}
+}
